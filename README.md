@@ -68,7 +68,7 @@ To eliminate the risk of unintended configuration changes by an AI model, securi
 ### 1. Clone & Install with `uv`
 
 ```bash
-git clone https://github.com/<your-username>/netops-mcp-agent.git
+git clone https://github.com/NimaNs44/netops-mcp-agent.git
 cd netops-mcp-agent
 uv sync --python 3.12
 ```

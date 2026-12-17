@@ -76,7 +76,7 @@ flowchart LR
 </div>
 
 ```bash
-git clone https://github.com/<your-username>/netops-mcp-agent.git
+git clone https://github.com/NimaNs44/netops-mcp-agent.git
 cd netops-mcp-agent
 uv sync --python 3.12
 ```
