@@ -1,0 +1,21 @@
+devices:
+  mikrotik-core:
+    vendor: mikrotik
+    host: 192.168.100.1
+    port: 443
+    protocol: https  # Use "http" if only www (port 80) is enabled in GNS3
+    verify_ssl: false
+    username_env: MIKROTIK_CORE_USERNAME
+    password_env: MIKROTIK_CORE_PASSWORD
+    timeout: 10
+    description: "Core MikroTik RouterOS v7 in GNS3"
+
+  cisco-edge:
+    vendor: cisco_ios
+    host: 192.168.100.2
+    port: 22
+    username_env: CISCO_EDGE_USERNAME
+    password_env: CISCO_EDGE_PASSWORD
+    secret_env: CISCO_EDGE_ENABLE_SECRET
+    timeout: 15
+    description: "Edge Cisco IOS router in GNS3"

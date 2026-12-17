@@ -1,0 +1,45 @@
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing, linters & caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local secrets & real lab inventory (never commit!)
+.env
+.env.*
+!.env.example
+inventory.yaml
+inventory.yml
+
+# Local AI client / machine-specific configs
+opencode.json
+.opencode/
+.cursor/
+
+# IDE & OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & certificates
+*.log
+*.pem
+*.key

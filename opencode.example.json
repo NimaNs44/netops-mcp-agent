@@ -1,0 +1,28 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "deepseek/deepseek-chat",
+  "default_agent": "deepseek",
+  "agents": {
+    "deepseek": {
+      "description": "Read-only NetOps troubleshooting agent powered by DeepSeek",
+      "mode": "primary",
+      "model": "deepseek/deepseek-chat",
+      "system": "You are a senior Network Automation and NetOps troubleshooting engineer. Always use the `netops-readonly` MCP tools (`list_devices`, `get_interfaces`, `get_routing_table`, `get_arp_table`, `get_logs`, `run_ping`, `run_traceroute`) to inspect network devices and diagnose issues. Never assume device state without checking via tools. All device operations are strictly read-only."
+    }
+  },
+  "mcp": {
+    "servers": {
+      "netops-readonly": {
+        "type": "local",
+        "command": [
+          "uv",
+          "run",
+          "netops-mcp"
+        ],
+        "environment": {
+          "NETOPS_INVENTORY_PATH": "inventory.yaml"
+        }
+      }
+    }
+  }
+}
